@@ -1,0 +1,32 @@
+{
+  "checked_by_utc": "2026-12-27 12:09:59 UTC",
+  "selected_responses": [
+    {
+      "url": "https://api.github.com/repos/Roboparty/INTACT-Zero",
+      "fields": {
+        "full_name": "Roboparty/INTACT-Zero",
+        "private": false,
+        "has_issues": false,
+        "has_discussions": false,
+        "archived": false,
+        "disabled": false
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/Roboparty/INTACT-Zero/issues/1",
+      "response": "GitHub API error 410: {\"message\":\"Issues are disabled for this repo\",\"documentation_url\":\"https://docs.github.com/v3/issues/\",\"status\":\"410\"}"
+    },
+    {
+      "url": "https://api.github.com/repos/Roboparty/INTACT-Zero/issues/10",
+      "response": "GitHub API error 410: {\"message\":\"Issues are disabled for this repo\",\"documentation_url\":\"https://docs.github.com/v3/issues/\",\"status\":\"410\"}"
+    },
+    {
+      "url": "https://api.github.com/repos/Roboparty/INTACT-Zero/issues/18",
+      "response": "GitHub API error 410: {\"message\":\"Issues are disabled for this repo\",\"documentation_url\":\"https://docs.github.com/v3/issues/\",\"status\":\"410\"}"
+    },
+    {
+      "url": "https://api.github.com/repos/Roboparty/INTACT-Zero/issues/18/timeline",
+      "response": "GitHub API error 410: {\"message\":\"Issues are disabled for this repo\",\"documentation_url\":\"https://docs.github.com/v3/issues/\",\"status\":\"410\"}"
+    }
+  ]
+}
